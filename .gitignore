@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/
+notebooks/__pycache__/
+.env
+.DS_Store 
